@@ -6,7 +6,7 @@ My personal config files.
 
 [user]
     name = Alex Carter
-    email = alex.carter.demo@gmail.com
+    email = alex.carter.csec.demo@gmail.com
 
 [core]
     editor = vim
